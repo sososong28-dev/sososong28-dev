@@ -13,7 +13,7 @@ I connect product discovery, commercialization and AI-assisted development.
 
 | Project | Focus |
 | --- | --- |
-| Court Legacy | Basketball career simulation |
+| [Court Legacy](https://github.com/sososong28-dev/court-legacy) | Basketball career simulation |
 | Story Planet | Interactive children's stories |
 | HoopRadar | Basketball training |
 | Calm Play Lab | Small, relaxing browser games |
