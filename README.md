@@ -14,13 +14,16 @@ I connect product discovery, commercialization and AI-assisted development.
 | Project | Focus |
 | --- | --- |
 | [Court Legacy](https://github.com/sososong28-dev/court-legacy) | Basketball career simulation |
-| Story Planet | Interactive children's stories |
-| HoopRadar | Basketball training |
-| Calm Play Lab | Small, relaxing browser games |
-| B20 Pet Lab | Story-driven digital pets and hardware exploration |
-| AI Product Workflow | Market discovery, product planning and AI-assisted delivery |
+| [Story Planet](https://github.com/sososong28-dev/story-planet) | Interactive children's stories |
+| [HoopRadar](https://github.com/sososong28-dev/hoopradar) | Basketball training |
+| [Calm Play Lab](https://github.com/sososong28-dev/calm-play-lab) | Small, relaxing browser games |
+| [Thousand-Layer Cat](https://github.com/sososong28-dev/thousand-layer-cat) | Original 60-second timing game |
+| [Tiny Repair Shop](https://github.com/sososong28-dev/tiny-repair-shop) | Original restoration-game mechanics |
 
-Project links will be added as each release is reviewed and published.
+**[More projects in progress →](project-notes.md)**  
+B20 Pet Lab · AI poker training · role memory · Word Duel · Core Pilot · basketball data research · Pixel Workshop · video analysis · personal web · KinLife.
+
+Some repositories are deliberately source-only or prototype editions; see each README for scope and limitations.
 
 ## How I work
 
